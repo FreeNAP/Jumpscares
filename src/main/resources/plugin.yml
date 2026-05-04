@@ -1,0 +1,19 @@
+name: Jumpscares
+version: '1.0.0'
+main: com.github.jumpscares.Jumpscares
+api-version: '1.13'
+authors: [ haqi ]
+description: 41 different auto-sent screamers for your horror server!
+softdepend:
+  - WorldGuard
+  - PlaceholderAPI
+commands:
+  js:
+    description: Jumpscares management
+    usage: /<command> [reload|toggle]
+  scare:
+    description: Scare a player with a screamer
+    usage: /<command> <player|*> <screamer>
+  scarepoint:
+    description: Manage scare points
+    usage: /<command> <create|list|remove> [args...]

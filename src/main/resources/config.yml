@@ -1,0 +1,87 @@
+# Jumpscares Configuration
+
+# Auto-scare settings
+auto-scare:
+  enabled: true
+  # Period in seconds between auto-scare checks
+  period: 120
+  # Only scare at night (13000-23000 ticks)
+  only-at-night: false
+  # Scare in dark places (light level <= threshold)
+  dark-places:
+    enabled: true
+    light-threshold: 4
+  # Minimum players online for auto-scare
+  min-players: 1
+  # Chance per check (0.0 - 1.0)
+  chance: 0.3
+
+# Which screamers are enabled for auto-scare
+# Set to false to disable a specific screamer
+enabled-screamers:
+  ANGRY_CHEST: true
+  ANGRY_WOLVES: true
+  BAT_ON_HEAD: true
+  BURNING_SKULL: true
+  CRAZY_GUY: true
+  CREEPY_LAUGH: true
+  CREEPY_STATUE: true
+  DARKNESS: true
+  DONT_TURN_AROUND: true
+  ELDER_CURSE: true
+  FAKE_CREEPER: true
+  FAKE_DAMAGE: true
+  FAKE_LAVA: true
+  FAKE_TNT: true
+  FALLING_SPIDERS: true
+  FIREWORKS: true
+  FUNERAL_MARCH: true
+  LIGHTNING: true
+  LOOK_AT_ENDER: true
+  LOOK_DOWN: true
+  PUMPKIN_HELMET: true
+  PUSHING_MOB: true
+  SOMETHING_INSIDE: true
+  SOUND_COLOSSUS: true
+  SOUND_SCREAM: true
+  SOUND_STEPS: true
+  SPINNING_MOBS: true
+  SPINNING_PLAYER: true
+  THEY_ARE_WATCHING: true
+  TO_THE_HEAVEN: true
+  TRAP_MOB: true
+  WATCHING_MOBS: true
+  WEEPING_ANGEL: true
+  WELCOME_HOME: true
+  WINDOWS_CRASHER: true
+  POLTERGEIST_DOORS: true
+  POLTERGEIST_LIGHT: true
+  FAKE_SKELETON: true
+  FAKE_WARDEN: true
+  SCARY_PLAYER: true
+  IMAGE_SCREAMER: true
+
+# Messages (supports & color codes)
+messages:
+  plugin-reloaded: "&8&l| &bPlugin reloaded!"
+  no-permissions: "&cYou don't have permission!"
+  no-screamer-access: "&cYou can't send this screamer!"
+  cant-toggle-for-others: "&cYou can't toggle screamers for others!"
+  no-such-player: "&cNo such player on the server!"
+  no-nearest-players: "&cNo other players in this world!"
+  no-such-screamer: "&cNo screamer with this name!"
+  screamers-enabled: "&8&l| &6Screamers enabled!"
+  screamers-disabled: "&8&l| &aScreamers disabled!"
+  player-protected: "&6%p &7is currently protected from screamers"
+  player-scared: "&6%p &7was scared by &6%s"
+  all-players-were-scared: "&7All players were scared by &6%s"
+  players-only: "&cPlayers only!"
+  scarepoints:
+    created: "&8&l| &dScarepoint created!"
+    removed: "&8&l| &aScarepoint removed!"
+    list-empty: "&8&l| &eScarepoint list is empty."
+    no-such-mode: "&cNo scarepoint mode with this name!"
+  panic: "&cYou can't do that! You're panicking."
+  screamers-are-disabled: "&8&l| &7Screamers are disabled. Type /js toggle to re-enable them."
+  screamers-are-enabled: "&8&l| &7Screamers are enabled. Type /js toggle to disable them."
+  player-auto-scared: "&7Player &e%p &7was scared by &e%s"

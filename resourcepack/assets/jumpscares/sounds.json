@@ -1,0 +1,50 @@
+{
+    "scare1": {
+        "sounds": [{"name": "jumpscares:scare1", "stream": false}],
+        "subtitle": "Jumpscare!"
+    },
+    "scare2": {
+        "sounds": [{"name": "jumpscares:scare2", "stream": false}],
+        "subtitle": "Jumpscare!"
+    },
+    "scare3": {
+        "sounds": [{"name": "jumpscares:scare3", "stream": false}],
+        "subtitle": "Something screams"
+    },
+    "screamer": {
+        "sounds": [{"name": "jumpscares:screamer1", "stream": false}],
+        "subtitle": "A horrible scream"
+    },
+    "deep_rumble": {
+        "sounds": [{"name": "jumpscares:deep_rumble", "stream": false}],
+        "subtitle": "Deep rumbling"
+    },
+    "heartbeat": {
+        "sounds": [{"name": "jumpscares:heartbeat", "stream": false}],
+        "subtitle": "Heart pounding"
+    },
+    "dark_ambient": {
+        "sounds": [{"name": "jumpscares:dark_ambient", "stream": false}],
+        "subtitle": "Eerie silence"
+    },
+    "footstep": {
+        "sounds": [{"name": "jumpscares:footstep", "stream": false}],
+        "subtitle": "Footsteps nearby"
+    },
+    "high_scream": {
+        "sounds": [{"name": "jumpscares:high_scream", "stream": false}],
+        "subtitle": "Piercing scream"
+    },
+    "warden_roar": {
+        "sounds": [{"name": "jumpscares:warden_roar", "stream": false}],
+        "subtitle": "Something roars"
+    },
+    "creeper_hiss": {
+        "sounds": [{"name": "jumpscares:creeper_hiss", "stream": false}],
+        "subtitle": "Hissing..."
+    },
+    "wind_howl": {
+        "sounds": [{"name": "jumpscares:wind_howl", "stream": false}],
+        "subtitle": "Wind howls"
+    }
+}
